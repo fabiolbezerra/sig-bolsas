@@ -95,10 +95,8 @@
                         </p:column>
 
                         <p:column headerText="Situação" style="width:120px; text-align:center;" priority="1">
-                            <p:tag value="#{avaliacaoBean.obterDescricaoSituacao(inscricao.situacao)}"
-                                   severity="#{inscricao.situacao == 'A' ? 'success' :
-                                               inscricao.situacao == 'I' ? 'danger' :
-                                               inscricao.situacao == 'H' ? 'info' : 'warning'}"/>
+                            <p:tag value="#{inscricao.situacao}" converter="situacaoConverter"
+                                   severity="#{avaliacaoBean.obterSeveridadeSituacao(inscricao.situacao)}"/>
                         </p:column>
 
                         <p:column headerText="Ações" style="width:120px; text-align:center;" priority="1">

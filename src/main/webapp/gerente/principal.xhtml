@@ -17,27 +17,35 @@
                 <p>Gerencie o sistema e acompanhe relatórios e estatísticas</p>
             </div>
 
-            <!-- Seção: Análises e Classificações -->
+            <!-- Seção: Gestão de Inscrições -->
             <div class="dashboard-section">
                 <div class="dashboard-section-title">
                     <i class="pi pi-chart-bar" style="margin-right: 0.5rem;"></i>
-                    Análises e Classificações
+                    Gestão de Inscrições
                 </div>
                 <div class="card-grid">
-                    <h:link outcome="/acesso-negado.xhtml" styleClass="dashboard-card blue">
+                    <h:link outcome="/gerente/inscricao/ranking.xhtml" styleClass="dashboard-card blue">
                         <span class="card-icon blue">
-                            <i class="pi pi-calculator"></i>
-                        </span>
-                        <h3 class="card-title">Calcular Pontuação</h3>
-                        <p class="card-description">Calcule pontos de pesquisadores</p>
-                    </h:link>
-
-                    <h:link outcome="/acesso-negado.xhtml" styleClass="dashboard-card green">
-                        <span class="card-icon green">
                             <i class="pi pi-sort-amount-down"></i>
                         </span>
-                        <h3 class="card-title">Classificar Pesquisadores</h3>
-                        <p class="card-description">Ranking de classificação</p>
+                        <h3 class="card-title">Ranking de Pesquisadores</h3>
+                        <p class="card-description">Calcule pontuação e classifique pesquisadores</p>
+                    </h:link>
+
+                    <h:link outcome="/gerente/inscricao/triagem-bolsista.xhtml" styleClass="dashboard-card green">
+                        <span class="card-icon green">
+                            <i class="pi pi-users"></i>
+                        </span>
+                        <h3 class="card-title">Triagem de Bolsistas</h3>
+                        <p class="card-description">Homologar, aprovar e indeferir inscrições</p>
+                    </h:link>
+
+                    <h:link outcome="/gerente/inscricao/lista.xhtml" styleClass="dashboard-card orange">
+                        <span class="card-icon orange">
+                            <i class="pi pi-list"></i>
+                        </span>
+                        <h3 class="card-title">Inscrições por Edital</h3>
+                        <p class="card-description">Liste inscrições de pesquisadores por edital</p>
                     </h:link>
                 </div>
             </div>
@@ -123,6 +131,14 @@
                     Relatórios e Histórico
                 </div>
                 <div class="card-grid">
+                    <h:link outcome="/gerente/auditoria/lista.xhtml" styleClass="dashboard-card blue">
+                        <span class="card-icon blue">
+                            <i class="pi pi-shield"></i>
+                        </span>
+                        <h3 class="card-title">Log de Auditoria</h3>
+                        <p class="card-description">Histórico completo de ações do sistema</p>
+                    </h:link>
+
                     <h:link outcome="/acesso-negado.xhtml" styleClass="dashboard-card orange">
                         <span class="card-icon orange">
                             <i class="pi pi-dollar"></i>

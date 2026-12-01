@@ -62,10 +62,8 @@
                         </p:column>
 
                         <p:column headerText="Situação" priority="1" style="width:130px; text-align:center;">
-                            <p:tag value="#{inscricaoBean.obterSituacaoLabel(inscricao.situacao)}"
-                                   severity="#{inscricao.situacao == 'A' ? 'success' :
-                                               inscricao.situacao == 'I' ? 'danger' :
-                                               inscricao.situacao == 'H' ? 'info' : 'warning'}"/>
+                            <p:tag value="#{inscricao.situacao}" converter="situacaoConverter"
+                                   severity="#{inscricaoBean.obterSeveridadeSituacao(inscricao.situacao)}"/>
                         </p:column>
 
                         <p:column headerText="Detalhes" priority="1" style="width:80px; text-align:center;">
@@ -85,8 +83,8 @@
                                  rendered="#{not empty inscricaoBean.obterPorPesquisador()}"
                                  style="margin-top: 1.5rem;">
                         <f:facet name="header">Inscrições Indeferidas — Motivos</f:facet>
-                        <p:column rendered="#{inscricao.situacao == 'I'}">
-                            <ui:fragment rendered="#{inscricao.situacao == 'I'}">
+                        <p:column rendered="#{inscricao.situacao != null and inscricao.situacao.toString() == 'I'}">
+                            <ui:fragment rendered="#{inscricao.situacao != null and inscricao.situacao.toString() == 'I'}">
                                 <div style="background: #fff5f5; border-left: 4px solid #e53e3e; padding: 0.75rem 1rem; border-radius: 4px;">
                                     <strong>#{inscricao.edital.titulo}</strong> — Protocolo: #{inscricao.protocolo}
                                     <p style="margin-top: 0.5rem; color: #555;">

@@ -86,6 +86,14 @@ public class InscricaoBolsistaBean {
                 bolsista = PESSOA_RN.obter(bolsistaID);
                 System.out.println("Carregando bolsista ID: " + bolsistaID);
             }
+
+            if ((inscricaoBolsista == null || inscricaoBolsista.getId() == null)
+                    && bolsista != null && planoDeTrabalho != null) {
+                InscricaoBolsista encontrada = inscricaoBolsistaRN.obter(bolsista, planoDeTrabalho);
+                if (encontrada != null) {
+                    inscricaoBolsista = encontrada;
+                }
+            }
         } catch (Exception e) {
             System.out.println("Erro ao inicializar InscricaoBolsistaBean: " + e.getMessage());
             UtilBean.criarMensagemDeErro("Erro ao carregar inscrição do Bolsita");

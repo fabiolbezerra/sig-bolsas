@@ -3,6 +3,7 @@ package br.edu.ufra.entidade;
 import br.edu.ufra.entidade.tipo.EnumTipoUnidadeAdministrativa;
 
 import jakarta.persistence.*;
+import java.util.Objects;
 import jakarta.validation.constraints.NotNull;
 import java.util.ArrayList;
 import java.util.List;
@@ -14,6 +15,7 @@ import java.util.List;
         @NamedQuery(name = "UnidadeAdministrativa.findById", query = "SELECT o FROM UnidadeAdministrativa o WHERE o.id = :id")})
 public class UnidadeAdministrativa {
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id", nullable = false)
     private Integer id;
 
@@ -73,16 +75,13 @@ public class UnidadeAdministrativa {
 
     @Override
     public boolean equals(Object object) {
-        if (this == object) return true;
         if (object == null || getClass() != object.getClass()) return false;
-
         UnidadeAdministrativa that = (UnidadeAdministrativa) object;
-        if (this.id == null || that.id == null) return false;
-        return this.id.equals(that.id);
+        return Objects.equals(id, that.id);
     }
 
     @Override
     public int hashCode() {
-        return (id != null) ? id.hashCode() : 0;
+        return Objects.hashCode(id);
     }
 }

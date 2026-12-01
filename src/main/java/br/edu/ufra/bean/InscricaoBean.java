@@ -150,14 +150,13 @@ public class InscricaoBean {
         }
     }
 
-    public String obterSituacaoLabel(Character situacao) {
-        if (situacao == null) return "Pendente";
+    public String obterSeveridadeSituacao(Character situacao) {
+        if (situacao == null) return "warning";
         switch (situacao) {
-            case 'P': return "Pendente";
-            case 'H': return "Homologada";
-            case 'A': return "Aprovada";
-            case 'I': return "Indeferida";
-            default:  return "-";
+            case 'A': return "success";
+            case 'I': return "danger";
+            case 'H': return "info";
+            default:  return "warning";
         }
     }
 

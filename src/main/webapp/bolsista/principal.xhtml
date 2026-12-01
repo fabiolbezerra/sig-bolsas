@@ -3,6 +3,7 @@
         xmlns="http://www.w3.org/1999/xhtml"
         xmlns:ui="http://xmlns.jcp.org/jsf/facelets"
         xmlns:h="http://xmlns.jcp.org/jsf/html"
+        xmlns:f="http://xmlns.jcp.org/jsf/core"
 >
 
     <ui:define name="title">Dashboard - Bolsista</ui:define>
@@ -98,7 +99,8 @@
                         <p class="card-description">Veja o andamento do seu edital</p>
                     </h:link>
 
-                    <h:link outcome="/acesso-negado.xhtml" styleClass="dashboard-card green">
+                    <h:link outcome="/bolsista/pessoa/detalhes.xhtml" styleClass="dashboard-card green">
+                        <f:param name="pessoaID" value="#{papelBean.usuarioLogado.id}"/>
                         <span class="card-icon green">
                             <i class="pi pi-user-edit"></i>
                         </span>

@@ -23,7 +23,9 @@ insert into pessoa
     (6, 'Deciola', '1989-03-05', '91999990002', 'deciola@ufra.edu.br', 'ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb', 1),
     (7, 'Klissiomara', '1989-04-05', '91999990003', 'klissiomara@ufra.edu.br', 'ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb', 1),
     (8, 'Orlando', '1989-05-05', '91999990004', 'orlando@ufra.edu.br', 'ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb', 1),
-    (9, 'Reginaldo Andrew', '2002-10-07', '91999990707', 'reginaldo.silva@discente.ufra.edu.br', 'ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb', 1);
+    (9, 'Reginaldo Andrew', '2002-10-07', '91999990707', 'reginaldo.silva@discente.ufra.edu.br', 'ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb', 1),
+    (10, 'Romao','2002-10-07', '91999990707', 'romao@discente.ufra.edu.br', 'ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb', 1),
+    (11, 'Reginaldo','2002-10-07', '91999990707', 'reginaldoandrew07@gmail.com', 'ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb', 1);
 
 -- papéis
 insert into papel
@@ -53,3 +55,5 @@ insert into pessoa_papel
     (12, 5, 2), -- Yan / Administrador
     (13, 5, 9), -- Andrew / Administrador
     (14, 1, 9), -- Andrew / Coordenador
+    (15, 4, 10), -- Romão / Bolsista
+    (16, 1, 11); -- Andrew / Coordenador

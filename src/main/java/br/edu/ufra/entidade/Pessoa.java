@@ -179,11 +179,11 @@ public class Pessoa {
         if (object == null || getClass() != object.getClass()) return false;
 
         Pessoa pessoa = (Pessoa) object;
-        return id.equals(pessoa.id);
+        return Objects.equals(id, pessoa.id);
     }
 
     @Override
     public int hashCode() {
-        return id.hashCode();
+        return Objects.hashCode(id);
     }
 }

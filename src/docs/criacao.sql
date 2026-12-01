@@ -388,6 +388,7 @@ CREATE TABLE IF NOT EXISTS log_auditoria (
     entidade VARCHAR(100),
     entidade_id INT,
     descricao VARCHAR(500),
+    ip_address VARCHAR(40),
     data_hora DATETIME NOT NULL)
 ENGINE = InnoDB;
 

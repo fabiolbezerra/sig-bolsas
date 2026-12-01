@@ -15,6 +15,13 @@
                     <i class="pi pi-users"></i>
                     Inscrições no Edital
                 </h1>
+                <h:link outcome="/gerente/inscricao/ranking.xhtml"
+                        rendered="#{inscricaoBean.edital != null}"
+                        styleClass="btn-new">
+                    <f:param name="editalID" value="#{inscricaoBean.edital.id}"/>
+                    <i class="pi pi-sort-amount-down"></i>
+                    <span>Ver Ranking</span>
+                </h:link>
             </div>
 
             <div class="content-card">

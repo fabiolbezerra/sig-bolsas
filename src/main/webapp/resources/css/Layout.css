@@ -740,7 +740,7 @@
 }
 
 /* =============================================
-   RESPONSIVIDADE
+   RESPONSIVIDADE todo Responsividade não está implementada, apenas o básico para telas menores.
    ============================================= */
 
 @media (min-width: 641px) {

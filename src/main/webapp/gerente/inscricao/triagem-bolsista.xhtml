@@ -62,10 +62,8 @@
                         </p:column>
 
                         <p:column headerText="Situação" priority="1" style="width:120px; text-align:center;">
-                            <p:tag value="#{triagemBolsistaBean.obterDescricaoSituacao(inscricao.situacao)}"
-                                   severity="#{inscricao.situacao == 'A' ? 'success' :
-                                               inscricao.situacao == 'I' ? 'danger' :
-                                               inscricao.situacao == 'H' ? 'info' : 'warning'}"/>
+                            <p:tag value="#{inscricao.situacao}" converter="situacaoConverter"
+                                   severity="#{triagemBolsistaBean.obterSeveridadeSituacao(inscricao.situacao)}"/>
                         </p:column>
 
                         <p:column headerText="Ações" priority="1" style="width:180px; text-align:center;">
@@ -76,7 +74,7 @@
                                              update="formTriagem"
                                              ajax="true"
                                              actionListener="#{triagemBolsistaBean.homologar(inscricao)}"
-                                             rendered="#{inscricao.situacao == 'P'}">
+                                             rendered="#{inscricao.situacao != null and inscricao.situacao.toString() == 'P'}">
                                 <p:confirm header="Confirmar" message="Homologar esta inscrição?" icon="pi pi-info-circle"/>
                             </p:commandButton>
 
@@ -87,7 +85,7 @@
                                              update="formTriagem"
                                              ajax="true"
                                              actionListener="#{triagemBolsistaBean.aprovar(inscricao)}"
-                                             rendered="#{inscricao.situacao == 'H'}">
+                                             rendered="#{inscricao.situacao != null and inscricao.situacao.toString() == 'H'}">
                                 <p:confirm header="Confirmar" message="Aprovar esta inscrição?" icon="pi pi-check"/>
                             </p:commandButton>
 
@@ -96,7 +94,7 @@
                                              styleClass="ui-button-danger"
                                              update="formTriagem dialogIndeferimento"
                                              ajax="true"
-                                             rendered="#{inscricao.situacao != 'I' and inscricao.situacao != 'A'}"
+                                             rendered="#{inscricao.situacao == null or (inscricao.situacao.toString() != 'I' and inscricao.situacao.toString() != 'A')}"
                                              oncomplete="PF('dlgIndeferimento').show()"
                                              actionListener="#{triagemBolsistaBean.setSelecionada(inscricao)}"/>
                         </p:column>

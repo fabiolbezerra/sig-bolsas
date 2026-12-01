@@ -38,13 +38,9 @@ build/
 ### Mac OS ###
 .DS_Store
 
+/src/docs/temp/**
 /src/docs/Sig-Bolsas-DER.mwb.bak
-/src/docs/Prompts.txt
-/src/docs/RelatorioSolucoes.md
-/src/docs/RelatorioErros.pdf
-/src/docs/ResumoAutenticacao.txt
-/src/docs/PromptReestruturacaoCSS.md
-/src/docs/QuebradoCssHome.png
-/src/docs/QuebradoCssLogin.png
+/persistence.xml
+/webContext.xml
 
 *.zip

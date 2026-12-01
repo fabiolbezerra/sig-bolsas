@@ -95,11 +95,11 @@ public class Comite {
         if (object == null || getClass() != object.getClass()) return false;
 
         Comite comite = (Comite) object;
-        return id.equals(comite.id);
+        return Objects.equals(id, comite.id);
     }
 
     @Override
     public int hashCode() {
-        return id.hashCode();
+        return Objects.hashCode(id);
     }
 }

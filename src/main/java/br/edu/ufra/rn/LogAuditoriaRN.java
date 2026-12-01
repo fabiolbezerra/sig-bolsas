@@ -30,9 +30,9 @@ public class LogAuditoriaRN {
         }
     }
 
-    public static void registrar(String usuario, EnumAcaoAuditoria acao, String descricao) {
-        registrar(usuario, acao, null, null, descricao, null);
-    }
+//    public static void registrar(String usuario, EnumAcaoAuditoria acao, String descricao) {
+//        registrar(usuario, acao, null, null, descricao, null);
+//    }
 
     public static void registrar(String usuario, EnumAcaoAuditoria acao, String descricao, String ipAddress) {
         registrar(usuario, acao, null, null, descricao, ipAddress);

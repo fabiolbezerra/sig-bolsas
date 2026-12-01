@@ -39,10 +39,8 @@
                                 </div>
                                 <div>
                                     <strong>Situação:</strong>
-                                    <p:tag value="#{avaliacaoBean.obterDescricaoSituacao(avaliacaoBean.inscricao.situacao)}"
-                                           severity="#{avaliacaoBean.inscricao.situacao == 'A' ? 'success' :
-                                                       avaliacaoBean.inscricao.situacao == 'I' ? 'danger' :
-                                                       avaliacaoBean.inscricao.situacao == 'H' ? 'info' : 'warning'}"/>
+                                    <p:tag value="#{avaliacaoBean.inscricao.situacao}" converter="situacaoConverter"
+                                           severity="#{avaliacaoBean.obterSeveridadeSituacao(avaliacaoBean.inscricao.situacao)}"/>
                                 </div>
                                 <div>
                                     <strong>Pontuação Pesquisador:</strong>
